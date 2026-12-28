@@ -2,16 +2,16 @@ import { createSignal, onCleanup, onMount, type JSX } from "solid-js"
 import { getCurrentWindow } from "@tauri-apps/api/window"
 import { useAppVersie, versieLabel } from "./lib/appversie"
 
-/** Het OpenAEC-symbool (open bouwblok), vereenvoudigd voor 16–18 px. */
+/** Het OpenAEC Foundation-symbool, de kleine versie, in de kleuren voor een donkere achtergrond (Deep Forge). */
 export function Symbool(props: { class?: string }) {
   return (
-    <svg class={props.class} viewBox="-72 -64 144 152" aria-hidden="true">
-      <g stroke="#D97706" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
-        <polygon points="-65,-23 0,15 0,82 -65,45" fill="#D97706" fill-opacity="0.35" />
-        <polygon points="0,-58 65,-23 0,15 -65,-23" fill="#D97706" fill-opacity="0.2" />
-        <path d="M65,-23V45L0,82M0,15V35" fill="none" />
-      </g>
-      <path d="M0,35L65,0" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" />
+    <svg class={props.class} viewBox="-101 -101 202 202" aria-hidden="true">
+      <path fill="#FF9F1C" d="M0 -100L86.60 -50L0 0L-86.60 -50Z" />
+      <path fill="#FFFFFF" d="M-86.60 -42.93L-2.83 5.44L-2.83 98.37L-86.60 50Z" />
+      <path fill="#6E3507" d="M17.55 12.31L71.88 -19.06L71.88 45.75L17.55 77.12Z" />
+      <path fill="#FFCF87" d="M71.88 45.75L17.55 77.12L17.55 14.38Z" />
+      <path fill="#E07F08" fill-rule="evenodd" d="M2.83 5.44L86.60 -42.93L86.60 50L2.83 98.37ZM17.55 12.31L71.88 -19.06L71.88 45.75L17.55 77.12Z" />
+      <path fill="#F28C0A" d="M-60.62 -1L-29.44 17L-29.44 49L-60.62 31Z" />
     </svg>
   )
 }
